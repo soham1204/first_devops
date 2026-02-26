@@ -1,1 +1,2 @@
 today is thursday hello! this is first devops practical
+hello welcome to the devops world
